@@ -1,0 +1,29 @@
+/* Home: offshore em destaque (óleo e gás + eólica flutuante) */
+.offshore .cabeca { max-width: 820px; }
+.mercados { display: grid; gap: 24px; }
+@media (min-width: 940px) { .mercados { grid-template-columns: 1fr 1fr; } }
+.mercado { background: #fff; color: var(--texto); display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(0, 0, 0, .22); }
+.mercado-foto { position: relative; }
+.mercado-foto img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.mercado-rotulo { position: absolute; left: 0; bottom: 0; background: var(--vermelho); color: #fff; font-family: var(--titulo); font-weight: 700; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; padding: 8px 16px; }
+.mercado-corpo { padding: 24px 26px 28px; display: grid; gap: 14px; align-content: start; flex: 1; }
+.secao-escura .mercado-corpo .h3 { font-size: clamp(21px, 2vw, 26px); color: var(--azul-escuro); }
+.mercado-corpo > p { color: var(--mudo); font-size: 16.5px; }
+.mercado-prod { border-top: 2px solid var(--azul); }
+.mercado-prod li { border-bottom: 1px solid var(--linha); }
+.mercado-prod a { display: grid; grid-template-columns: 9.5em 1fr; gap: 2px 14px; padding: 11px 0; text-decoration: none; align-items: baseline; }
+.mercado-prod b { font-family: var(--titulo); font-weight: 700; font-size: 17px; color: var(--azul-escuro); }
+.mercado-prod span { font-size: 15.5px; color: var(--mudo); }
+.mercado-prod a:hover b { color: var(--vermelho); }
+.mercado-consulta { font-family: var(--titulo); font-weight: 600; font-size: 13.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--azul-medio); }
+.mercado-corpo .btn { justify-self: start; margin-top: 6px; }
+@media (max-width: 520px) { .mercado-prod a { grid-template-columns: 1fr; } }
+.offshore-fatos { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); background: #fff; border-top: 4px solid var(--vermelho); }
+.offshore-fatos div { padding: 20px 24px; border-right: 1px solid var(--linha); }
+.offshore-fatos div:last-child { border-right: 0; }
+.offshore-fatos b { display: block; font-family: var(--titulo); font-weight: 700; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.1; color: var(--azul); }
+.offshore-fatos span { font-size: 15px; color: var(--mudo); }
+@media (max-width: 760px) { .offshore-fatos { grid-template-columns: 1fr; } .offshore-fatos div { border-right: 0; border-bottom: 1px solid var(--linha); } }
+.apoio { margin-top: clamp(40px, 5vw, 64px); }
+.apoio > .h3 { color: #fff; margin-bottom: 18px; }
+.apoio .aplic-card p b { color: var(--azul-medio); }
